@@ -1,5 +1,8 @@
 # Logging and Monitoring in Kubernetes
 
+## Kubernetes Logging, Monitoring and Observability
+
+![Kubernetes Observability Architecture](./images/kubernetes-observability.png)
 
 ---
 

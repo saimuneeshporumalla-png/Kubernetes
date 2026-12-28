@@ -4,6 +4,8 @@
 
 ![Kubernetes Observability Architecture](./images/kubernetes-observability.png)
 
+---
+
 ## 1. Introduction
 
 Logging and Monitoring are important concepts in Kubernetes used to understand application behaviour, troubleshoot issues, and maintain application availability.
@@ -81,8 +83,6 @@ kubectl logs pod-name --previous
 
 Centralized logging collects logs from multiple Pods and nodes into a common location.
 
-![Kubernetes Logging Architecture](./images/logging-architecture.png)
-
 ### Logging Workflow
 
 1. Applications generate logs inside containers.
@@ -155,8 +155,6 @@ kubectl top pods --containers
 **Note:** These commands require Metrics Server to be installed and operational.
 
 ## Monitoring Architecture
-
-![Kubernetes Monitoring Architecture](./images/monitoring-architecture.png)
 
 ### Monitoring Workflow
 
@@ -245,8 +243,6 @@ Observability generally consists of three pillars:
 1. Logs
 2. Metrics
 3. Traces
-
-![Three Pillars of Observability](./images/observability.png)
 
 ### 1. Logs
 
@@ -354,4 +350,3 @@ Observability is the ability to understand the internal state of a system throug
 - **Monitoring:** How is the system performing?
 - **Tracing:** Where did the request spend its time?
 - **Observability:** Understand the internal state of the system using telemetry data.
-
